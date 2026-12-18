@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">InstaSave HD</string>
+    <string name="nav_downloader">Saver</string>
+    <string name="nav_gallery">Saved</string>
+    <string name="nav_profile_finder">HD Profile</string>
+    <string name="hero_badge">NO LOGIN • FAST HD</string>
+    <string name="hero_title">Save Reels, Stories &amp; HD Photos</string>
+    <string name="hero_subtitle">Paste any public Instagram link or @username to download in original HD quality.</string>
+    <string name="input_placeholder">Paste Instagram link or @username…</string>
+    <string name="btn_paste">Paste</string>
+    <string name="btn_fetch">Fetch HD</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_download_hd">Download HD</string>
+    <string name="btn_download_all">Download All (%1$d)</string>
+    <string name="btn_copy_caption">Copy Caption</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_open_gallery">Open</string>
+    <string name="btn_delete">Delete</string>
+    <string name="clipboard_detected">Instagram link found in clipboard</string>
+    <string name="clipboard_tap_fetch">Tap to paste &amp; fetch HD</string>
+    <string name="empty_vault_title">Your HD Vault is Empty</string>
+    <string name="empty_vault_subtitle">Downloaded Reels, Stories, Posts, and Profile Photos will appear here for offline playback and sharing.</string>
+    <string name="how_to_title">Download in 2 Taps</string>
+    <string name="how_to_step1">1. Tap Share or Copy Link on any public Reel, Story, Post, or Profile.</string>
+    <string name="how_to_step2">2. Share straight to InstaSave HD or tap Paste &amp; Fetch HD.</string>
+    <string name="profile_finder_title">HD Profile Photo &amp; Grid</string>
+    <string name="profile_finder_subtitle">Enter any public @username to view full-resolution profile photo &amp; latest posts without logging in.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "InstaSave HD",
+  "description": "Fast HD Instagram Reels, Stories, Posts, and Profile Photo saver without login.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
